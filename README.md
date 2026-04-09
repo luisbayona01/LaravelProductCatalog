@@ -4,6 +4,12 @@ Catálogo de productos profesional desarrollado con **Laravel 11**, autenticaci�
 
 ---
 
+### 🌐 Demo en Vivo
+Puedes probar la aplicación en funcionamiento y realizar las validaciones online en el siguiente enlace:
+[**https://catalogoslaravel.devsoftai.com**](https://catalogoslaravel.devsoftai.com)
+
+---
+
 ## 1. Documentación Requerida
 
 Para ejecutar este proyecto, asegúrate de tener instalado lo siguiente en tu entorno de desarrollo:
